@@ -1,5 +1,5 @@
 def message():
-    return "Hello to the world"
+    return "Hello from Devin"
 
 
 if __name__ == "__main__":
