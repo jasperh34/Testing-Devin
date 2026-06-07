@@ -1,5 +1,5 @@
 def message():
-    return "Hello to the world"
+    return "Hello from webhook"
 
 
 if __name__ == "__main__":
